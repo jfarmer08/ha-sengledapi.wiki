@@ -1,3 +1,11 @@
-![Product Code E1A-AC2](https://www.sengled.com.au/wp-content/uploads/4x-element-downlights-324x324-100x100.jpg)
-![Product Code E11-G23/E11-G33](https://de.sengled.com/upload/produkte/element/element-classic-produktuebersicht.png)
-![Product Code E11-G13](https://cdn.shopify.com/s/files/1/1176/7612/products/element_60W_softwhite_kit_grande_20bef8d6-40c2-4e8b-b2fd-bb416c857672.png?v=1562269621)
+Element Downlight
+Model E1A-AC2 manufactured by Sengled
+![Product Code E1A-AC2](https://zigbee.blakadder.com/assets/images/devices/Sengled_E1ACA4ABE38A.jpg)
+
+Element Classic A60 B22
+Model E11-G33 manufactured by Sengled
+![Product Code E11-G23/E11-G33](https://zigbee.blakadder.com/assets/images/devices/Sengled_E11-G33.jpg)
+
+Soft White A19 Bulb
+Model E11-G13 manufactured by Sengled
+![Product Code E11-G13](https://zigbee.blakadder.com/assets/images/devices/Sengled_E11-G13.jpg)
