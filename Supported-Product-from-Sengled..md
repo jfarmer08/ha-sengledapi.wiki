@@ -9,3 +9,7 @@ Model E11-G33 manufactured by Sengled
 Soft White A19 Bulb
 Model E11-G13 manufactured by Sengled
 ![Product Code E11-G13](https://zigbee.blakadder.com/assets/images/devices/Sengled_E11-G13.jpg)
+
+Sengled Multicolor A19 Bulb
+Model E11-N1EA manufactured by Sengled
+[Product Code E11-N1EA](https://zigbee.blakadder.com/assets/images/devices/Sengled_E11-N1EA.jpg)
