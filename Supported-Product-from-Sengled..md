@@ -12,4 +12,4 @@ Model E11-G13 manufactured by Sengled
 
 Sengled Multicolor A19 Bulb
 Model E11-N1EA manufactured by Sengled
-[Product Code E11-N1EA](https://zigbee.blakadder.com/assets/images/devices/Sengled_E11-N1EA.jpg)
+![Product Code E11-N1EA](https://zigbee.blakadder.com/assets/images/devices/Sengled_E11-N1EA.jpg)
