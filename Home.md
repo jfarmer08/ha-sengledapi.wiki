@@ -2,7 +2,7 @@
 # Supported devices
 
 In case you own a Sengled device which is **NOT** listed here, please see
-[How to support new devices](../wiki/how_to_support_new_devices).
+[How to support new devices](../wiki/How-to-support-new-devices).
 
 
 ### Sengled Bulbs
