@@ -1,3 +1,4 @@
+# This is a work in progress and all bubls my not be support at this time.
 # Supported devices
 
 In case you own a Sengled device which is **NOT** listed here, please see
