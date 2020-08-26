@@ -21,7 +21,7 @@ In case you own a Sengled device which is **NOT** listed here, please see
 | E11-U3E | Sengled Element color plus B22 (on/off, brightness, ~~color temperature~~, ~~color xy~~) | ![./images/E11-U3E.jpg](./images/E11-U3E.jpg) |
 | E12-N14 | Sengled Element Classic (BR30) (on/off, brightness) | ![../images/E12-N14.jpg](./images/E12-N14.jpg) |
 | E1ACA4ABE38A | Sengled Element downlight smart LED bulb (on/off, brightness) | ![../images/E1ACA4ABE38A.jpg](./images/E1ACA4ABE38A.jpg) |
-| E1D-G73WNA | Sengled Smart window and door sensor (contact) | ![../images/E1D-G73WNA.jpg](./images/E1D-G73WNA.jpg) |
-| E1C-NB6 | Sengled Smart plug (on/off) | ![../images/E1C-NB6.jpg](./images/E1C-NB6.jpg) |
+| ~~E1D-G73WNA~~ | ~~Sengled Smart window and door sensor (contact)~~ | ~~![../images/E1D-G73WNA.jpg](./images/E1D-G73WNA.jpg)~~ |
+| ~~E1C-NB6~~ | ~~Sengled Smart plug (on/off)~~ | ~~![../images/E1C-NB6.jpg](./images/E1C-NB6.jpg)~~ |
 | E1E-G7F | Sengled Smart switch  (action) | ![../images/E1E-G7F.jpg](./images/devices/E1E-G7F.jpg) |
 
