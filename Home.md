@@ -9,7 +9,7 @@ In case you own a Sengled device which is **NOT** listed here, please see
 
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| E11-G13 | Sengled Element Classic (A19) Soft White (on/off, brightness) | ![../images/E11-G13.jpg](./images/E11-G13.jpg) |
+| (E11-G13)[https://us.sengled.com/products/sengled-smart-led-soft-white-a19-bulb] | Sengled Element Classic (A19) Soft White (on/off, brightness) | ![../images/E11-G13.png](./images/E11-G13.ping) |
 | E11-G14 | Sengled Element Classic (A19) Daylight (on/off, brightness) | ![../images/E11-G13.jpg](./images/E11-G13.jpg) |
 | E11-G23 | Sengled Element Classic (A60 E27) (on/off, brightness) | ![../images/E11-G23-E11-G33.jpg](./images/E11-G23-E11-G33.jpg) |
 | E11-G33 | Sengled Element Classic (A60 B22) (on/off, brightness) | ![../images/E11-G23-E11-G33.jpg](./images/E11-G23-E11-G33.jpg) |
